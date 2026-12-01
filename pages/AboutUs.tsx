@@ -379,6 +379,7 @@ const AboutUs = () => {
                 { name: 'Sarah Ali', title: 'President', img: '/asset/sarah-ali.jpg' },
                 { name: 'Omar Terkawi', title: 'Director of Development', img: '/asset/omar-terkawi.png' },
                 { name: 'Thaddaus Hays Jr.', title: 'Director of Business Development', img: '/asset/thaddaus-hays.jpg' },
+                { name: 'Mujtaba Sarfaraz', title: 'Director of Capital Markets', img: '/asset/mujtaba-sarfaraz.jpg' },
                 { name: 'Dan Prosser', title: 'Senior Advisor', img: '/asset/dan-prosser.png' },
                 { name: 'John Stevens', title: 'Legal Counsel', img: '/asset/john-stevens.jpg' },
                 { name: 'Anish N. Kantharia', title: 'Director of Marketing', img: '/asset/anish-kantharia.jpg' },
